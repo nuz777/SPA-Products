@@ -1,4 +1,4 @@
-# StockPro · Inventario — Módulo 3 JavaScript
+# StockPro · Inventario — Módulo 3 JavaScript ^_^
 
 Aplicación web completa que integra los conceptos fundamentales del **Módulo 3**:
 manipulación del DOM, Local Storage y Fetch API con operaciones CRUD.
