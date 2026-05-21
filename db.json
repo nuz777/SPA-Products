@@ -1,0 +1,20 @@
+{
+  "productos": [
+    {
+      "nombre": "Agua mineral 1.5L",
+      "precio": 2200,
+      "stock": 42,
+      "categoria": "Bebidas",
+      "fecha": "14 de may de 2026",
+      "id": 1
+    },
+    {
+      "nombre": "Cafe",
+      "precio": 34,
+      "stock": 5,
+      "categoria": "Papelería",
+      "fecha": "14 de may de 2026",
+      "id": 2
+    }
+  ]
+}
